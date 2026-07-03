@@ -1,4 +1,4 @@
-# zapret---youtube-fixing 2.0.0c
+# zapret---youtube-fixing 2.0.0c tg https://t.me/zapret_discor
 NEW: Ускорение Telegram Desktop - https://t.me/zapret_discor
 Альтернатива https://t.me/zapret_discor
 Также вы можете материально поддержать оригинального разработчика zapret тут
